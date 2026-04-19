@@ -1,0 +1,11 @@
+{
+  "dir": "spec/model",
+  "summary": "Canonical domain model, requirement cards, coverage, interactions, and traces",
+  "children": [
+    { "path": "domain.md", "kind": "fact", "summary": "Entities, formats, state machines, and invariants" },
+    { "path": "requirements.md", "kind": "fact", "summary": "Canonical requirement cards (one row per ID)" },
+    { "path": "coverage.md", "kind": "fact", "summary": "Source construct to card/vector/target coverage matrix" },
+    { "path": "interactions.md", "kind": "fact", "summary": "Interaction and precedence matrix" },
+    { "path": "traces.md", "kind": "fact", "summary": "Normative SOCKS5 and DNS traces" }
+  ]
+}

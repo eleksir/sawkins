@@ -1,0 +1,9 @@
+{
+  "dir": "spec/views/protocol",
+  "summary": "Protocol views for the SOCKS5 server, DNS client, and HTTP proxy server roles",
+  "children": [
+    { "path": "socks5.md", "kind": "fact", "summary": "SOCKS5 server role view" },
+    { "path": "dns.md", "kind": "fact", "summary": "DNS client/resolver role view" },
+    { "path": "http-connect.md", "kind": "fact", "summary": "HTTP/2 and HTTP/3 encrypted proxy server role view" }
+  ]
+}

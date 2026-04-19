@@ -1,0 +1,8 @@
+{
+  "dir": "spec/history",
+  "summary": "Non-normative extraction history and SPEC defect ledger",
+  "children": [
+    { "path": "extraction.md", "kind": "journal", "summary": "Pass log, N-version derivations, pre-mortem" },
+    { "path": "defects.md", "kind": "register", "summary": "SPEC defects, source gaps, defect-search verdict" }
+  ]
+}

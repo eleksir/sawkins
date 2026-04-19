@@ -1,0 +1,9 @@
+{
+  "dir": "spec/conformance",
+  "summary": "Positive, negative, and trace conformance cases",
+  "children": [
+    { "path": "vectors.md", "kind": "fact", "summary": "Positive hand-derived vectors" },
+    { "path": "negative.md", "kind": "fact", "summary": "Malformed, boundary, and ordering cases" },
+    { "path": "traces.md", "kind": "fact", "summary": "Trace vector index; bodies are in model/traces.md" }
+  ]
+}

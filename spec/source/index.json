@@ -1,0 +1,7 @@
+{
+  "dir": "spec/source",
+  "summary": "Versioned RFC source inventory",
+  "children": [
+    { "path": "sources.md", "kind": "fact", "summary": "S1-S37 source table, authority, version, and source notes" }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "dir": "spec/target",
+  "summary": "Implementation target profile and validation mapping",
+  "children": [
+    { "path": "profile.md", "kind": "fact", "summary": "T1 model, component map, validation procedure, known leads" }
+  ]
+}

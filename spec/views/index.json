@@ -1,0 +1,7 @@
+{
+  "dir": "spec/views",
+  "summary": "Derived views over the canonical model",
+  "children": [
+    { "path": "protocol", "kind": "dir", "summary": "Role-scoped protocol views" }
+  ]
+}

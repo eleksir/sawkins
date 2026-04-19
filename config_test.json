@@ -1,0 +1,24 @@
+{
+	// IP resolution mode: ipv4, ipv6, ipv4-first, ipv6-first
+	"ip_resolve": "ipv4-first",
+	// DNS server address family selection: ipv4, ipv6, mixed
+	"ip_dns": "mixed",
+	// Server addressing mode: ipv4, ipv6, ipv4-first, ipv6-first, mixed
+	"ip_mode": "ipv4-first",
+	"listen": "0.0.0.0",
+	"port": 1085,
+	"log": "sawkins.log",
+	"loglevel": "debug",
+	"username": "",
+	"password": "",
+	"dns_resolvers": ["8.8.8.8:53", "8.8.4.4:53"],
+	"doh_resolvers": ["https://dns.google/dns-query"],
+	"use_system_dns": false,
+	"resolve_timeout": 2,
+	"cache_records_per_shard": 10000,
+	"cache_shards_amount": 16,
+	"cache_min_ttl": 60,
+	"cache_max_ttl": 3600,
+	"cache_neg_ttl": 300,
+	"dns_debug": true
+}
